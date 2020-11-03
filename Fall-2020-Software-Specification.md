@@ -28,6 +28,8 @@ Bulldog Banking is a website that allows you to conveniently keep track of your 
 
 **1.2 Scope**
 
+Bulldog Banking is an online banking website that allows users to sign up for an account. Once a user has created or has an existing account, they are able to log in from the homepage using their credentials. There the user will have access to the user dashboard where financial information is displayed such as the user’s account balance for their checking and/or savings. As well as viewing recent transactions, bills this upcoming week, saving goals, and more. 
+
 
 There are people with various reasons that need financial assistance. Some people can be forgetful about paying their bills, others are bad/inexperienced at handling money, while others just need help managing their budgets.
 Our website is designed to help people to be more organized with their finances, and allows users to have a better understanding and control of their finances. Users can set monthly bill reminders, set financial goals, and provide their spending information. Our website will offer a simple user interface such as a calendar system with information containing specific details about bills, and the total amount spent that day, week, month or year. 
@@ -56,6 +58,7 @@ The website will be hosted on a web server that will be able to accessed anywher
 
 **2.1.3 The database**
 
+The B.B. website can be accessed by any website through any desktop browser that can connect through the internet. However, when it comes to mobile devices with mobile browsers the website is not well-formatted for a mobile user experience. While the website can be accessed by mobile users, it is not well-formatted to view on a smaller screen. 
 
 The database used for this project will be directly integrated through the framework (Django). By default, the database will be created using SQLite3 by models. It will access the users authenticated information, and interact with the users stored information such as their bills, accounts, personal information, and transactions. We use class-based views to have direct access to the database in order to make adjustments or add/remove data by the user. The administrators also have access to modify this information and see the tables in the database. Visualizations are linked to the database so information that is adjusted should also be reflected visually. The user will be linked by a foreign key of the logged in authenticated user. 
 
