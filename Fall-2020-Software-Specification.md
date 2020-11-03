@@ -1,1 +1,186 @@
 Welcome to the Team5Repo wiki!
+
+
+
+**CSCI 150 Fall Project**
+
+1. Introduction
+
+2. Description
+
+3. Requirements
+
+4. Prioritization
+
+5. Diagrams
+
+
+
+
+
+## 1. Introduction
+
+**1.1 Purpose**
+
+
+Bulldog Banking is a website that allows you to conveniently keep track of your money from monthly expenses, to manage your money according to your own personal goals. This wiki page will show our list of features and development of the site. This will provide an overview of our development stages and serve as an outline to fulfill our requirements. 
+
+
+**1.2 Scope**
+
+
+There are people with various reasons that need financial assistance. Some people can be forgetful about paying their bills, others are bad/inexperienced at handling money, while others just need help managing their budgets.
+Our website is designed to help people to be more organized with their finances, and allows users to have a better understanding and control of their finances. Users can set monthly bill reminders, set financial goals, and provide their spending information. Our website will offer a simple user interface such as a calendar system with information containing specific details about bills, and the total amount spent that day, week, month or year. 
+Once a user makes an account, they will be prompted to input some of their information that’ll help give BB a better understanding of the user. The user also has the ability to skip this and select their own options. The dashboard is where you are able to access all of the main features and see an overview of your current standing with visuals made from charts.js. The site will need to be able to establish a reliable connection between the client and the server to access and update user information.
+ 
+**1.3 Overview**
+
+
+This wiki will focus on giving an in-depth look at the features and the overall concepts of the site. It will serve as documentation for developers to follow through the development stages of BB.  This will serve as a documentation d BB delivers this all in one convenient package that is simple, clean, and user-friendly interface that is easy to view your information.
+ 
+## 2. Description
+
+**Product Components 2.1**
+
+
+**2.1.1 Client**
+
+The user interactive experience. HTML, CSS, and some JavaScript will give the user and admin a user interface to interact with. To connect the front-end development to the database, the Python framework Django is used.  
+
+
+**2.1.2 Server**
+
+
+The website will be hosted on a web server that will be able to accessed anywhere as long as there is an internet connection. It will be able to interact with the database and relay information to the client side. 
+
+
+**2.1.3 The database**
+
+
+The database used for this project will be directly integrated through the framework (Django). By default, the database will be created using SQLite3 by models. It will access the users authenticated information, and interact with the users stored information such as their bills, accounts, personal information, and transactions. We use class-based views to have direct access to the database in order to make adjustments or add/remove data by the user. The administrators also have access to modify this information and see the tables in the database. Visualizations are linked to the database so information that is adjusted should also be reflected visually. The user will be linked by a foreign key of the logged in authenticated user. 
+
+
+**Example of Users -**
+
+Username: Test1
+
+Password: algorithm: pbkdf2_sha256 iterations: 216000 salt: l9C1oS****** hash: kfsK9R**************************************
+
+Permissions: active
+
+**Example of User’s personal information -**
+
+First name: John    
+
+Last name: Doe    
+
+Address: 1234 W. Shaw
+
+City: Fresno    
+
+State: CA    
+
+Zipcode: 93726    
+
+Dob: 1/1/01    
+
+Phone: 123-456-7890
+
+Email: g@gmail.com
+
+Author: Test1
+
+
+**Example of Bills table -**
+
+Bill name: Spotify
+
+User id: Test1
+
+Bill Amount: 10.00
+
+Due Date: 2020-11-05
+
+**2.2 Users**
+
+The application will have two types of users, a user and a superuser (administrator). The user will be able to input some of their personal and financial information in order to see and keep track of their financial situation.
+
+## 3. Requirements
+
+
+**3.1 UI Requirements**
+
+Home page, Sign up page, admin page, User Dashboard, Calendar, personal info page, etc. 
+
+**ID: UIR1**
+
+_Main Page:_
+
+Description: Given a user has the write web-address, the user is at the main homepage of the website, where you will be able to login and sign up page if needed. 
+
+Rationale: In order to access the site
+
+Dependency: None.
+
+**ID: UIR2**
+
+_Sign-up page:_
+
+Description: A user is able to create a username and enter a valid password, that is then authenticated and registered to the database. They will then be redirected to the homepage where they are able to login. 
+
+Rationale: In order to become a registered user and to use the site.
+
+Dependency: UIR1
+
+**ID: UIR3**
+
+_User Dashboard:_
+
+Description: Given a user has logged in, they will be brought to a page 
+where they are able to view their main accounts, as well as latest transactions and view their calendar of upcoming bills or previous spending. If needed, they are able to click on buttons that will redirect the user to input or update their information. 
+
+Rationale: In order to access the site
+
+Dependency: UIR1
+
+**ID: UIR4**
+
+_Accounts page:_
+
+Description: A user can go into the accounts page in order to view, update, or add new accounts to their account (limit 3). This will allow them to separate their expenses according to which type of account they are using. 
+
+Rationale: Keep track of what account they are using in order to better assess their finances. 
+
+Dependency: UIR3
+
+**ID: UIR5**
+
+_Bills page:_
+
+Description: A user can input what type of bills they have, the amount, due date in order to keep track of their finances and to plan their week/month.
+
+Rationale: Give the user 
+
+Dependency: UIR3
+
+**3.2 Functional Requirements**
+
+**3.3 Non-Functional Requirements**
+
+
+## 4. Prioritization
+ 
+ | Week | Goal |
+ | ---- | ---- |
+ | Sept 29 | Framework can localhost and display html pages |
+ | Oct 6 | Database is created, pages are able to redirect |
+ | Oct 13 | User/signup authenticated, database table created for users |
+ | Oct 20 | Table created for Input user info, user can logout |
+ | Oct 27 | New tables created, integrate updated User-Dash html |
+ | Nov 3 | Finish admin page, Ability to add information to tables with foreign key of authenticated user |
+ | Nov 10 | Rest API, Visual Creation in JavaScript |
+ | Nov 17 | Calendar, Dashboard Display important info, go public by hosting on server |
+ | Nov 24 | Messages added on site, polished up site |
+
+
+## 5. Diagrams
