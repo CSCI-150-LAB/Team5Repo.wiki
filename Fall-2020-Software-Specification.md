@@ -243,4 +243,4 @@ Sequence Diagram:
 [[https://github.com/CSCI-150-LAB/Team5Repo/blob/master/diagrams/Sequence%20Diagram.png]]
 
 Class Diagram:
-[[]]
+[[https://github.com/CSCI-150-LAB/Team5Repo/blob/master/diagrams/class-users-diagram.png]]
