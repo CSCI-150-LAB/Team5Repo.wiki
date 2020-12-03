@@ -160,7 +160,7 @@ Dependency: UIR3
 
 _Bills page:_
 
-Description: A user can input what type of bills they have, the amount, due date in order to keep track of their finances and to plan their week/month.
+Description: A user can input what type of bills they have, the amount, due date in order to keep track of their finances and to plan their week/month. User is also able to view their transactions in a Calendar format.
 
 Rationale: Give the user a way to display their bill information, as well as interact with the bill and pay it. 
 
@@ -172,11 +172,20 @@ Description: User is able to view create, delete, and update their transactions.
 
 Rationale: User is able to view and interact with their transactions. 
 
-
 Dependency: UIR3
+
 
 **3.2 Functional Requirements**
 
+**ID: FR1**
+
+_Transactions:_
+
+Description: User is able to view create, delete, and update their transactions. 
+
+Rationale: User is able to view and interact with their transactions. 
+
+Dependency: 
 
 
 **3.3 Non-Functional Requirements**
