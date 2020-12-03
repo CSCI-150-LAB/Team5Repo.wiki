@@ -236,4 +236,4 @@ Rationale: Privacy remains between users.
 
 
 ## 5. Diagrams
-![]([[/diagrams/Team5UseCaseDiagram]])
+[[https://github.com/CSCI-150-LAB/Team5Repo/blob/master/diagrams/Team5UseCaseDiagram.png]]
