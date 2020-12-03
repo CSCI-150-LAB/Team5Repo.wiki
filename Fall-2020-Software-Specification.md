@@ -148,9 +148,9 @@ Dependency: UIR1
 
 **ID: UIR4**
 
-_Accounts page:_
+_Userinfo page:_
 
-Description: A user can go into the accounts page in order to view, update, or add new accounts to their account (limit 3). This will allow them to separate their expenses according to which type of account they are using. 
+Description: A user can go into the accounts page in order to view, update, or add new information to their account. This will allow them to input their information as a member of the bank. 
 
 Rationale: Keep track of what account they are using in order to better assess their finances. 
 
@@ -162,40 +162,50 @@ _Bills page:_
 
 Description: A user can input what type of bills they have, the amount, due date in order to keep track of their finances and to plan their week/month.
 
-Rationale: Give the user 
+Rationale: Give the user a way to display their bill information, as well as interact with the bill and pay it. 
+
+**ID: UIR6**
+
+_Transactions:_
+
+Description: User is able to view create, delete, and update their transactions. 
+
+Rationale: User is able to view and interact with their transactions. 
+
 
 Dependency: UIR3
 
 **3.2 Functional Requirements**
 
-**3.2 Non-Functional Requirements**
 
 
-3.2.1 Responsive UI
+**3.3 Non-Functional Requirements**
+
+3.3.1 Responsive UI
 
 Description: User should be able to access their information from the database and navigate through the site within 3 seconds of requesting an action
 Rationale: In order for the user to have a fluid experience. 
 
 
-3.2.2 Maintainability
+3.3.2 Maintainability
 
 Description: Developers should be able to fix a discovered bug or issue relatively quickly as code is separated according to their functionality.
 Rationale: In order for the site to continue to function and issues be kept to a minimal wait time. 
 
 
-3.2.3 Usability
+3.3.3 Usability
 
 Description: Due to simplicity of the site's design, user is able to fluently navigate through the site with ease and use what functions they desire.
 Rationale: In order for the users to have a pleasing experience while using the site, where important information is clearly visual and easy to access. 
 
 
-3.2.4 Browser Compatibility 
+3.3.4 Browser Compatibility 
 
 Description: Web application will work on any major Internet Browser (Firefox, Google Chrome, Safari) 
 Rationale: In order for the user to be able to access the web application for use with their internet browser of choice.
 
 
-3.2.5 Security
+3.3.5 Security
 
 Description: user's password should be encrypted, and not able to access any other user's data within the site if they are not authorized to do so. 
 Rationale: Privacy remains between users. 
