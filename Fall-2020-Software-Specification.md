@@ -236,3 +236,4 @@ Rationale: Privacy remains between users.
 
 
 ## 5. Diagrams
+![]([[/diagrams/Team5UseCaseDiagram]])
