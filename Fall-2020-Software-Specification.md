@@ -168,7 +168,37 @@ Dependency: UIR3
 
 **3.2 Functional Requirements**
 
-**3.3 Non-Functional Requirements**
+**3.2 Non-Functional Requirements**
+
+
+3.2.1 Responsive UI
+
+Description: User should be able to access their information from the database and navigate through the site within 3 seconds of requesting an action
+Rationale: In order for the user to have a fluid experience. 
+
+
+3.2.2 Maintainability
+
+Description: Developers should be able to fix a discovered bug or issue relatively quickly as code is separated according to their functionality.
+Rationale: In order for the site to continue to function and issues be kept to a minimal wait time. 
+
+
+3.2.3 Usability
+
+Description: Due to simplicity of the site's design, user is able to fluently navigate through the site with ease and use what functions they desire.
+Rationale: In order for the users to have a pleasing experience while using the site, where important information is clearly visual and easy to access. 
+
+
+3.2.4 Browser Compatibility 
+
+Description: Web application will work on any major Internet Browser (Firefox, Google Chrome, Safari) 
+Rationale: In order for the user to be able to access the web application for use with their internet browser of choice.
+
+
+3.2.5 Security
+
+Description: user's password should be encrypted, and not able to access any other user's data within the site if they are not authorized to do so. 
+Rationale: Privacy remains between users. 
 
 
 ## 4. Prioritization
