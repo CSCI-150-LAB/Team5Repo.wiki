@@ -430,16 +430,16 @@ Description: User should be able to access their information from the database a
 Rationale: In order for the user to have a fluid experience. 
 
 
-3.3.2 Maintainability
+3.3.2 Unique Usernames
 
-Description: Developers should be able to fix a discovered bug or issue relatively quickly as code is separated according to their functionality.
-Rationale: In order for the site to continue to function and issues be kept to a minimal wait time. 
+Description: Each user should have a username thats unique from any other username, so no two users should have the same username.
+Rationale: This would have potential sources of error within the database, as well as trying to login.
 
 
-3.3.3 Usability
+3.3.3 
 
-Description: Due to simplicity of the site's design, user is able to fluently navigate through the site with ease and use what functions they desire.
-Rationale: In order for the users to have a pleasing experience while using the site, where important information is clearly visual and easy to access. 
+Description: 
+Rationale: 
 
 
 3.3.4 Browser Compatibility 
