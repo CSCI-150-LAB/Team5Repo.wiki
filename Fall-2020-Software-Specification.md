@@ -435,20 +435,13 @@ Rationale: In order for the user to have a fluid experience.
 Description: Each user should have a username thats unique from any other username, so no two users should have the same username.
 Rationale: This would have potential sources of error within the database, as well as trying to login.
 
-
-3.3.3 
-
-Description: 
-Rationale: 
-
-
-3.3.4 Browser Compatibility 
+3.3.3 Browser Compatibility 
 
 Description: Web application will work on any major Internet Browser (Firefox, Google Chrome, Safari) 
 Rationale: In order for the user to be able to access the web application for use with their internet browser of choice.
 
 
-3.3.5 Security
+3.3.4 Security
 
 Description: user's password should be encrypted, and not able to access any other user's data within the site if they are not authorized to do so. 
 Rationale: Privacy remains between users. 
