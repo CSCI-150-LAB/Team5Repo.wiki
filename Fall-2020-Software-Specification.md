@@ -179,13 +179,247 @@ Dependency: UIR3
 
 **ID: FR1**
 
-_Transactions:_
+_Access to Website:_
 
-Description: User is able to view create, delete, and update their transactions. 
+Description: A place where the user can interact with the web application
 
-Rationale: User is able to view and interact with their transactions. 
+Rationale: So user can use the banking services online
 
-Dependency: 
+Dependency: None
+
+
+
+**ID: FR2**
+
+_Registration:_
+
+Description: A user can sign up to the site with a username and password
+
+Rationale: In order for the User to interact with the site and use services
+
+Dependency: FR1
+
+
+
+**ID: FR3**
+
+_Help page:_
+
+Description: A place where the user can view contact information of the bank
+
+Rationale: So user can gain assistance or interact with the bank if necessary.
+
+Dependency: FR1
+
+
+**ID: FR4**
+
+_User login:_
+
+Description: User is able to use their credentials they made during signing up in the Homepage
+
+Rationale: User is able to go to their user dashboard where they are able to interact with the site and bank.
+
+Dependency: FR 2
+
+
+
+**ID: FR5**
+
+_UserDashboard:_
+
+Description: A web portal where a user is able to get an overview of their billing information and view their current balance. 
+
+Rationale: A hub where the user can see their important information easily at a glance.
+
+Dependency: FR 4
+
+
+
+**ID: FR6**
+
+_Userinfo list:_
+
+Description: A place where the user can view their registration information on their profile
+
+Rationale: So user can be registered with the bank and view the information.
+
+Dependency: FR 5
+
+
+
+
+**ID: FR7**
+
+_Userinfo create:_
+
+Description: A user is able add their user information into the banks database.
+
+Rationale: So user can have their information registered with the bank. 
+
+Dependency: FR 6
+
+
+
+**ID: FR8**
+
+_Userinfo update:_
+
+Description: A user is able to update their user information into the banks database. 
+
+Rationale: So user can change their information registered with the bank. 
+
+Dependency: FR 6
+
+
+
+**ID: FR9**
+
+_Userinfo delete:_
+
+Description: A user is able to remove their user information into the banks database.
+
+Rationale: So user can remove their information registered with the bank. 
+
+Dependency: FR 6
+
+
+
+**ID: FR10**
+
+_bills list:_
+
+Description: A user can view their bill information.
+
+Rationale: So user can have their information registered with the bank. 
+
+Dependency: FR 5
+
+
+**ID: FR11**
+
+_bills create:_
+
+Description: A user is able to add a new bill into the database
+
+Rationale: So user can keep track of their upcoming bills. 
+
+Dependency: FR 10
+
+
+
+**ID: FR12**
+
+_bills update:_
+
+Description: A user is able to update their current bills.
+
+Rationale: So a user can change anything about their bills.
+
+Dependency: FR 10
+
+
+**ID: FR13**
+
+_bills delete:_
+
+Description: A user is able to delete an entry in their current bills.
+
+Rationale: So a user can delete a bills.
+
+Dependency: FR 10
+
+
+
+**ID: FR14**
+
+_billpay:_
+
+Description: When a payment is made, delete a bill if it has been paid.
+
+Rationale: user can pay one of their bills.
+
+Dependency: FR 10
+
+
+
+**ID: FR15**
+
+_transactions list:_
+
+Description: User is able to view their transactions history.
+
+Rationale: User can view and interact with their transactions. 
+
+Dependency: FR 5
+
+
+**ID: FR16**
+
+_transaction create:_
+
+Description: User is able to create a new transaction for their account.
+
+Rationale: So user is able to add a new transaction for their account. 
+
+Dependency: FR 14
+
+
+**ID: FR17**
+
+_transaction update:_
+
+Description: User is able to update transaction for their account.
+
+Rationale: So user is able to add a update transaction for their account. 
+
+Dependency: FR 14
+
+
+**ID: FR18**
+
+_transaction delete:_
+
+Description: User is able to delete transaction for their account.
+
+Rationale: So user is able to delete a transaction for their account if necessary.
+
+Dependency: FR 14
+
+
+**ID: FR18**
+
+_Calendar:_
+
+Description: User is able to view their upcoming bills by an interactive Calendar
+
+Rationale: So the user is able to get a view of their Bills in calendar format where it can be easier to keep track of the information.
+
+Dependency: FR 10
+
+
+**ID: FR19**
+
+_About Us:_
+
+Description: An about us of the bank and the developers.
+
+Rationale: To get more information of the developers
+
+Dependency: FR 1
+
+
+
+**ID: FR20**
+
+_Logout:_
+
+Description: A logged in user is able to log out once they are done with their session.
+
+Rationale: So the user is able to end their session. 
+
+Dependency: FR 4
+
 
 
 **3.3 Non-Functional Requirements**
