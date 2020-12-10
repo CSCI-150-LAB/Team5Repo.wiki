@@ -73,6 +73,11 @@ Permissions: active
 
 **Example of User’s personal information -**
 
+
+
+[[https://github.com/CSCI-150-LAB/Team5Repo/blob/master/diagrams/userinfo.png]]
+
+
 First name: John    
 
 Last name: Doe    
@@ -92,6 +97,11 @@ Phone: 123-456-7890
 Email: g@gmail.com
 
 Author: Test1
+
+
+**Example of Transactions table -** 
+
+[[https://github.com/CSCI-150-LAB/Team5Repo/blob/master/diagrams/Transactions.png]]
 
 
 **Example of Bills table -**
