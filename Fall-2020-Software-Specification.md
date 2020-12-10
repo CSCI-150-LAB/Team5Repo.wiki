@@ -78,28 +78,10 @@ Permissions: active
 [[https://github.com/CSCI-150-LAB/Team5Repo/blob/master/diagrams/userinfo.png]]
 
 
-First name: John    
-
-Last name: Doe    
-
-Address: 1234 W. Shaw
-
-City: Fresno    
-
-State: CA    
-
-Zipcode: 93726    
-
-Dob: 1/1/01    
-
-Phone: 123-456-7890
-
-Email: g@gmail.com
-
-Author: Test1
-
 
 **Example of Transactions table -** 
+
+Transactions are connected to a bill if bill pay is used by the special attribute, which serves as a foreign key. 
 
 [[https://github.com/CSCI-150-LAB/Team5Repo/blob/master/diagrams/Transactions.png]]
 
@@ -113,6 +95,8 @@ User id: Test1
 Bill Amount: 10.00
 
 Due Date: 2020-11-05
+
+
 
 **2.2 Users**
 
